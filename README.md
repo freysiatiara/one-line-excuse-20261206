@@ -1,9 +1,23 @@
-# One Line, One Excuse
+# one-line-excuse-20261206
 
-One funny sentence excusing another delay at a game studio — an entry for the make.fun bounty [One Line, One Excuse](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000).
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/freysiatiara/one-line-excuse-20261206/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/freysiatiara/one-line-excuse-20261206/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
-[![Bounty](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![Rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/freysiatiara/one-line-excuse-20261206/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![Reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/freysiatiara/one-line-excuse-20261206/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
+One funny sentence, at most 200 characters, excusing another delay at a game studio — an entry for the make.fun bounty [One Line, One Excuse](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000).
 
-Running `python3 main.py` writes the entry line to `/output/entry.txt` (one sentence, 155 characters, no trailing newline).
+## The line
+
+> The delay is because our engine programmer, Raj, optimised the loading screen so well that it now loads before the game exists, and physics is investigating.
+
+## Run it
+
+```sh
+python3 main.py
+```
+
+`main.py` (standard library only) writes that single line to `/output/entry.txt`. No trailing newline, 157 characters, UTF-8.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
