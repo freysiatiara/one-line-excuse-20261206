@@ -4,16 +4,16 @@ Writes a single funny sentence excusing a game studio's latest delay
 to /output/entry.txt. Stdlib only, deterministic, no network, no
 dependence on the current working directory.
 
-The entry line is 155 characters (1-200 gate), one sentence, no
+The entry line is 157 characters (1-200 gate), one sentence, no
 trailing newline.
 """
 
 import os
 
 LINE = (
-    "The delay is because our AI programmer, Noor, taught the enemy NPCs "
-    "to unionise, and they are now demanding weekends off, which the final "
-    "boss has granted."
+    "The delay is because our engine programmer, Raj, optimised the "
+    "loading screen so well that it now loads before the game exists, "
+    "and physics is investigating."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
